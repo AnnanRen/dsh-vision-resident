@@ -1,0 +1,5 @@
+# dsh-vision-resident bundle patch：把插件插入 profile 组合。
+# Host 半 = 常驻视觉服务（describe_image / subagent_vision 工具 + llm/stream 自动转译）。
+- insert:
+    - id: dsh-vision-resident
+      name: dsh-vision-resident
